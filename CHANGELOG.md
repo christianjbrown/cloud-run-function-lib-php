@@ -6,6 +6,12 @@ All notable changes to this package are recorded here. The format follows
 
 ## [Unreleased]
 
+## [2.0.2] - 2026-12-05
+
+### Changed
+
+- `guzzlehttp/guzzle` is now `^7.15 || ^8.0`, so the package installs with Guzzle 8 and still installs next to libraries that require Guzzle 7. The code needed no change: it only uses `GuzzleHttp\Psr7\Response`, and the tests pass on both majors.
+
 ## [2.0.1] - 2026-10-01
 
 ### Changed
@@ -61,7 +67,8 @@ First stable release.
 - Safe error handling: a `UserFriendlyExceptionInterface` message reaches the caller, anything else
   returns a generic error unless `DEBUG` is on, and every error is logged to stderr.
 
-[Unreleased]: https://github.com/christianjbrown/cloud-run-function-lib-php/compare/v2.0.1...HEAD
+[Unreleased]: https://github.com/christianjbrown/cloud-run-function-lib-php/compare/v2.0.2...HEAD
+[2.0.2]: https://github.com/christianjbrown/cloud-run-function-lib-php/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/christianjbrown/cloud-run-function-lib-php/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/christianjbrown/cloud-run-function-lib-php/compare/v1.0.0...v2.0.0
 [1.0.0]: https://github.com/christianjbrown/cloud-run-function-lib-php/releases/tag/v1.0.0
